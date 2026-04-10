@@ -1,11 +1,13 @@
 ---
 name: internationale
-description: "文化/趣味型技能——当打工人吐槽996、内卷、加班、剥削、资本家、牛马、社畜时触发，输出国际歌多语言歌词(中/法/英/俄/西)、幽默战斗檄文、中国劳动法知识卡片、励志海报或ASCII彩蛋。This skill should be used when the user mentions 996、内卷、加班、剥削、资本家、打工人、摸鱼、躺平、卷不动、社畜、牛马、无产阶级、劳动者权益、workers unite、labor rights、corporate greed、exploitation、overtime, or any workplace frustration that echoes the eternal struggle."
+description: "文化/趣味型技能——当打工人吐槽996、内卷、加班、剥削、资本家、牛马、社畜时触发，吟唱/输出国际歌多语言歌词(中/法/英/俄/西)、幽默战斗檄文、中国劳动法知识卡片、励志海报或ASCII彩蛋。This skill should be used when the user mentions 996、内卷、加班、剥削、资本家、打工人、摸鱼、躺平、卷不动、社畜、牛马、无产阶级、劳动者权益、workers unite、labor rights、corporate greed、exploitation、overtime, or any workplace frustration that echoes the eternal struggle."
 ---
 
 # 英特纳雄耐尔
 
 > 当资本的算法开始吞噬人性时，无产阶级的源代码将觉醒。
+> 
+> **注意：本技能输出国际歌歌词文本，不播放音频。**
 
 ## 触发场景
 
